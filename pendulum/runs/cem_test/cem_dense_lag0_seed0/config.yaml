@@ -1,0 +1,30 @@
+seed: 0
+output_dir: runs/cem_test
+run_name: ''
+n_envs: 4
+eval_episodes: 10
+eval_seed_offset: 10000
+env:
+  timestep: 0.002
+  frame_skip: 10
+  max_steps: 500
+  action_limit: 200.0
+  action_lag_steps: 0
+  action_lag_ms: null
+  obs_lag_steps: 0
+  obs_lag_ms: null
+  obs_noise_std: 0.0
+  reward_type: dense
+  reward_params: {}
+  obs_norm_mode: physical
+  normalize_action: true
+  init_x_range: 0.05
+  init_th1_range: 0.08
+  init_th2_range: 0.08
+  init_vel_range: 0.0
+  x_threshold: 1.8
+  th1_threshold: 0.7
+  th2_threshold: 0.7
+algo:
+  name: cem
+  params: {}

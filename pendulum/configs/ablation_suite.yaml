@@ -1,0 +1,50 @@
+output_dir: experiments/ablation
+seeds: [0, 1, 2]
+lag_steps: [0, 1, 2, 5, 10]
+reward_types: [dense, sparse_energy, lqr]
+n_envs: 4
+eval_episodes: 10
+eval_seed_offset: 20000
+
+base_env:
+  timestep: 0.002
+  frame_skip: 10
+  max_steps: 500
+  action_limit: 200.0
+  obs_lag_steps: 0
+  obs_noise_std: 0.0
+  obs_norm_mode: physical
+  normalize_action: true
+
+algos:
+  - name: lqr
+    params: {}
+  - name: cem
+    params:
+      policy_type: linear
+      init_mode: lqr
+      generations: 20
+      pop_size: 24
+      n_elite: 6
+      n_rollouts: 4
+      eval_interval: 5
+  - name: cmaes
+    params:
+      policy_type: linear
+      init_mode: lqr
+      generations: 20
+      pop_size: 24
+      n_rollouts: 4
+      eval_interval: 5
+  - name: ppo
+    params:
+      total_timesteps: 40000
+      n_steps: 512
+      batch_size: 128
+      eval_freq: 5000
+  - name: sac
+    params:
+      total_timesteps: 25000
+      learning_starts: 1000
+      batch_size: 256
+      eval_freq: 5000

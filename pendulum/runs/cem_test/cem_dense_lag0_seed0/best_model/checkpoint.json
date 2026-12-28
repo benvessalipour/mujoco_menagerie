@@ -1,0 +1,84 @@
+{
+  "format_version": "1.0",
+  "algo_name": "cem",
+  "weights_file": "linear_weights.npz",
+  "policy_class": "LinearPolicy",
+  "seed": 0,
+  "env_config": {
+    "timestep": 0.002,
+    "frame_skip": 10,
+    "max_steps": 500,
+    "action_limit": 200.0,
+    "action_lag_steps": 0,
+    "action_lag_ms": null,
+    "obs_lag_steps": 0,
+    "obs_lag_ms": null,
+    "obs_noise_std": 0.0,
+    "reward_type": "dense",
+    "reward_params": {},
+    "obs_norm_mode": "physical",
+    "normalize_action": true,
+    "init_x_range": 0.05,
+    "init_th1_range": 0.08,
+    "init_th2_range": 0.08,
+    "init_vel_range": 0.0,
+    "x_threshold": 1.8,
+    "th1_threshold": 0.7,
+    "th2_threshold": 0.7
+  },
+  "algo_config": {
+    "name": "cem",
+    "params": {}
+  },
+  "normalizer": {
+    "mode": "physical",
+    "obs_dim": 6,
+    "clip_range": 10.0,
+    "eps": 1e-08,
+    "physical_scale": [
+      1.8,
+      5.0,
+      0.7,
+      10.0,
+      0.7,
+      10.0
+    ],
+    "count": 0.0,
+    "mean": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "m2": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "metrics": {
+    "n_episodes": 10,
+    "mean_return": 998.5746938211105,
+    "std_return": 2.2527270344067447,
+    "mean_canonical_dense_return": 998.5746938211105,
+    "std_canonical_dense_return": 2.2527270344067447,
+    "mean_survival_steps": 500.0,
+    "std_survival_steps": 0.0,
+    "mean_survival_time_s": 10.0,
+    "survival_rate": 1.0,
+    "max_cart_drift": 0.319167578619064,
+    "mean_max_cart_drift": 0.10003127025446208,
+    "mean_angle_error": 0.005801893250949772,
+    "mean_control_effort": 16.723283279770424,
+    "mean_abs_action": 0.19379235626061203,
+    "iteration": 30,
+    "timesteps": 1389348,
+    "train_pop_mean_return": 998.1775314645644,
+    "train_pop_best_return": 998.1807294383455
+  }
+}

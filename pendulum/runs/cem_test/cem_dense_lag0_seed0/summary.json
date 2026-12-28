@@ -1,0 +1,25 @@
+{
+  "algo": "cem",
+  "checkpoint_dir": "runs/cem_test/cem_dense_lag0_seed0/best_model",
+  "best_metrics": {
+    "n_episodes": 10,
+    "mean_return": 998.5746938211105,
+    "std_return": 2.2527270344067447,
+    "mean_canonical_dense_return": 998.5746938211105,
+    "std_canonical_dense_return": 2.2527270344067447,
+    "mean_survival_steps": 500.0,
+    "std_survival_steps": 0.0,
+    "mean_survival_time_s": 10.0,
+    "survival_rate": 1.0,
+    "max_cart_drift": 0.319167578619064,
+    "mean_max_cart_drift": 0.10003127025446208,
+    "mean_angle_error": 0.005801893250949772,
+    "mean_control_effort": 16.723283279770424,
+    "mean_abs_action": 0.19379235626061203,
+    "iteration": 30,
+    "timesteps": 1389348,
+    "train_pop_mean_return": 998.1775314645644,
+    "train_pop_best_return": 998.1807294383455
+  },
+  "total_env_steps": 1389348
+}
